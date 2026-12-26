@@ -60,7 +60,7 @@ reports/         Methodology, audits, findings, and decision documents
 scripts/         Profiling, investigation, cleaning, validation, and analysis scripts
 sql/             Reviewed analytical SQL queries
 src/             Project source folder
-tests/           Project test folder
+tests/            Project test folder
 ```
 
 ## Setup and run
