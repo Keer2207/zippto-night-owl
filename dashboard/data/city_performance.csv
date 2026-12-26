@@ -1,0 +1,10 @@
+record_type,kpi_id,kpi_name,dimension,dimension_value,numerator,denominator,result,unit,formula_or_definition
+city_result,2,Net GMV by city since launch,city,Bengaluru,32119419.370000005,,32119419.370000005,INR,rank=1; delivered GMV + associated negative refund GMV; delivered GMV=32768928.70; refunds=-649509.33
+city_result,2,Net GMV by city since launch,city,Mumbai,29158100.17,,29158100.17,INR,rank=2; delivered GMV + associated negative refund GMV; delivered GMV=29750190.00; refunds=-592089.83
+city_result,2,Net GMV by city since launch,city,Gurugram,17013932.3,,17013932.3,INR,rank=3; delivered GMV + associated negative refund GMV; delivered GMV=17351666.92; refunds=-337734.62
+city_result,2,Net GMV by city since launch,city,Hyderabad,16813464.75,,16813464.75,INR,rank=4; delivered GMV + associated negative refund GMV; delivered GMV=17133019.82; refunds=-319555.07
+city_result,7,City night contribution margin per order,city,Hyderabad,-273096.1744,5061.0,-53.96091175656985,INR/order,"rank=1; city order contribution 251303.83 minus all enabled store-night costs 524400.00, divided by city night delivered orders"
+city_result,7,City night contribution margin per order,city,Gurugram,-274579.9518,5239.0,-52.41075621301775,INR/order,"rank=2; city order contribution 249820.05 minus all enabled store-night costs 524400.00, divided by city night delivered orders"
+city_result,7,City night contribution margin per order,city,Mumbai,-93621.58059999999,8973.0,-10.433698941268247,INR/order,"rank=3; city order contribution 430778.42 minus all enabled store-night costs 524400.00, divided by city night delivered orders"
+city_result,7,City night contribution margin per order,city,Bengaluru,-27015.72279999999,10070.0,-2.682792730883812,INR/order,"rank=4; city order contribution 497384.28 minus all enabled store-night costs 524400.00, divided by city night delivered orders"
+ranking_summary,7,City with most negative night contribution margin,most_negative_city,Hyderabad,-273096.1744,5061.0,-53.96091175656985,INR/order,city with lowest unrounded KPI 7 contribution margin per night order

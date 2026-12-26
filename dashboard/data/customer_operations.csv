@@ -1,0 +1,6 @@
+kpi_id,kpi_name,dimension,dimension_value,numerator,denominator,result,unit,formula_or_definition
+5,On-time delivery percentage,period_type,night,23566.0,29343.0,80.31216985311659,%,delivered_minutes <= promised_minutes; on-time / all delivered orders * 100
+5,On-time delivery percentage,period_type,day,96136.0,144383.0,66.58401612378188,%,delivered_minutes <= promised_minutes; on-time / all delivered orders * 100
+8,Night repeat rate,overall,since launch,7687.0,8968.0,85.71587867975022,%,eligible customers with >=2 distinct delivered night order IDs / eligible customers * 100
+9,Refund rate,period_type,night,381125.67000000004,13940154.26,2.7340132891757545,%,absolute associated refund GMV / eligible delivered-order GMV * 100; assigned by parent period
+9,Refund rate,period_type,day,1517763.18,83063651.17999998,1.8272290688390136,%,absolute associated refund GMV / eligible delivered-order GMV * 100; assigned by parent period

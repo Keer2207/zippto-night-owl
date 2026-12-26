@@ -1,0 +1,8 @@
+record_type,kpi_id,kpi_name,dimension,dimension_value,numerator,denominator,result,unit,formula_or_definition
+approved_kpi_result,1,Total canonical delivered orders,overall,all weeks,316981.0,,316981.0,orders,count distinct canonical delivered order_id; exclude test/refund rows
+approved_kpi_result,3,Night delivered-order share,overall,since launch,29343.0,173726.0,16.890390615106547,%,night delivered orders / all delivered orders since launch * 100
+approved_kpi_result,4,Average order value,period_type,night,13940154.26,29343.0,475.07597246361996,INR/order,delivered GMV / canonical delivered-order count
+approved_kpi_result,4,Average order value,period_type,day,83063651.17999998,144383.0,575.3007707278556,INR/order,delivered GMV / canonical delivered-order count
+approved_kpi_result,6,Contribution margin per delivered order,period_type,night,-668313.4295999999,29343.0,-22.775906676208972,INR/order,"[0.22*(GMV-discount)+delivery_fee-rider_cost-₹7] total minus applicable night store costs, divided by delivered order count"
+approved_kpi_result,6,Contribution margin per delivered order,period_type,day,14030313.759200001,144383.0,97.17427785265579,INR/order,"[0.22*(GMV-discount)+delivery_fee-rider_cost-₹7] total minus applicable night store costs, divided by delivered order count"
+approved_denominator_component,3,Since-launch delivered orders (KPI 3 denominator),overall,since launch,,,173726.0,orders,Existing denominator value from the approved KPI 3 row; no new KPI calculation.
