@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local credentials and generated archives/databases
+.streamlit/secrets.toml
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+
+# Dataset files are private by default; explicitly force-add only after review.
+data/raw/*
+data/processed/*
+
+# Row-level investigation samples may contain order, customer, store, or rider IDs.
+reports/city_mismatch_samples.csv
+reports/duplicate_order_samples.csv
+reports/refund_investigation_samples.csv
+reports/repeated_order_business_field_samples.csv
+reports/data_quality_issues.csv
